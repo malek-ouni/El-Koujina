@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EL Koujina - Recettes</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="recipes">
+    <div id="navbar-root"></div>
+
+    <main class="page">
+      <h1 class="section-title">Toutes les recettes</h1>
+      <div class="filters">
+        <select id="category-filter">
+          <option value="">Toutes categories</option>
+          <option value="Entree">Entree</option>
+          <option value="Plat">Plat</option>
+          <option value="Dessert">Dessert</option>
+          <option value="Vegan">Vegan</option>
+        </select>
+
+        <select id="difficulty-filter">
+          <option value="">Toutes difficultes</option>
+          <option value="Facile">Facile</option>
+          <option value="Moyen">Moyen</option>
+          <option value="Difficile">Difficile</option>
+        </select>
+      </div>
+
+      <div id="dynamic-recipes" class="grid"></div>
+    </main>
+
+    <footer>Explore, commente et aime les recettes de la communaute</footer>
+
+    <script src="./js/storage.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/feed.js"></script>
+  </body>
+</html>

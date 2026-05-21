@@ -1,0 +1,255 @@
+[
+  {
+    "title": "Brik a l oeuf",
+    "author_name": "Amina Jaziri",
+    "image_url": "https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Feuilles de malsouka, oeufs, thon, persil, capres, huile",
+    "steps": "Garnir la feuille, ajouter l oeuf, plier puis frire rapidement.",
+    "prep_time": 15,
+    "difficulty": "Facile",
+    "category": "Entree"
+  },
+  {
+    "title": "Couscous au poisson",
+    "author_name": "Youssef Ben Ali",
+    "image_url": "https://images.unsplash.com/photo-1464219222984-216ebffaaf85?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Semoule, poisson, harissa, legumes, pois chiches, huile d olive",
+    "steps": "Cuire la sauce, preparer le poisson puis servir avec la semoule vapeur.",
+    "prep_time": 75,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Makroudh au miel",
+    "author_name": "Sarra Trabelsi",
+    "image_url": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Semoule, dattes, miel, huile, eau de fleur d oranger",
+    "steps": "Former les losanges, cuire puis tremper dans le miel chaud.",
+    "prep_time": 60,
+    "difficulty": "Facile",
+    "category": "Dessert"
+  },
+  {
+    "title": "Ojja merguez",
+    "author_name": "Khalil Ben Salah",
+    "image_url": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Tomates, merguez, oeufs, poivrons, harissa",
+    "steps": "Faire revenir les merguez, ajouter la sauce tomate puis les oeufs.",
+    "prep_time": 30,
+    "difficulty": "Facile",
+    "category": "Plat"
+  },
+  {
+    "title": "Lablabi",
+    "author_name": "Amira Bouzid",
+    "image_url": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Pois chiches, ail, cumin, harissa, pain rassis, huile d olive",
+    "steps": "Preparer le bouillon, servir sur le pain et ajouter un oeuf si desire.",
+    "prep_time": 25,
+    "difficulty": "Facile",
+    "category": "Entree"
+  },
+  {
+    "title": "Slata Mechouia",
+    "author_name": "Meriem Hamdi",
+    "image_url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Poivrons, tomates, ail, thon, oeufs, huile d olive",
+    "steps": "Griller les legumes, ecraser, assaisonner puis garnir de thon et oeufs.",
+    "prep_time": 30,
+    "difficulty": "Facile",
+    "category": "Entree"
+  },
+  {
+    "title": "Kamounia",
+    "author_name": "Ahmed Ben Ali",
+    "image_url": "assets/images/kamounia.svg",
+    "ingredients": "Viande de boeuf, cumin, ail, piment, huile, persil",
+    "steps": "Faire revenir la viande, ajouter les epices puis mijoter jusqu a cuisson tendre.",
+    "prep_time": 55,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Chorba Frik",
+    "author_name": "Nour Bouzid",
+    "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Frik, agneau, tomate, pois chiches, coriandre, epices",
+    "steps": "Cuire la viande dans la sauce tomate, ajouter le frik et laisser mijoter.",
+    "prep_time": 50,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Bambalouni",
+    "author_name": "Sarra Trabelsi",
+    "image_url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Farine, levure, sucre, eau tiede, huile de friture",
+    "steps": "Petrir la pate, laisser lever, former des anneaux puis frire et sucrer.",
+    "prep_time": 40,
+    "difficulty": "Facile",
+    "category": "Dessert"
+  },
+  {
+    "title": "Mloukhia tunisienne",
+    "author_name": "Amina Jaziri",
+    "image_url": "assets/images/mloukhia.svg",
+    "ingredients": "Poudre de mloukhia, boeuf, ail, laurier, huile d olive",
+    "steps": "Delayer la poudre, cuire longtemps a feu doux avec la viande et les epices.",
+    "prep_time": 180,
+    "difficulty": "Difficile",
+    "category": "Plat"
+  }
+  ,
+  {
+    "title": "Tajine tunisien",
+    "author_name": "Fatma Gargouri",
+    "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Pommes de terre, viande hachee, oeufs, fromage, epices, persil",
+    "steps": "Faire revenir la viande et les epices, disposer sur les pommes de terre precuites, casser les oeufs, parsemer de fromage puis cuire au four.",
+    "prep_time": 60,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Kafteji",
+    "author_name": "Salah Ghribi",
+    "image_url": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Pommes de terre, poivrons, tomates, aubergine, ail, oeufs, huile",
+    "steps": "Couper et frire les legumes, melanger, ajouter des oeufs brouilles ou frits et servir chaud.",
+    "prep_time": 40,
+    "difficulty": "Facile",
+    "category": "Plat"
+  },
+  {
+    "title": "Kefta mtabga",
+    "author_name": "Hichem Saidi",
+    "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Viande hachee, oignon, persil, epices, tomates, huile",
+    "steps": "Former des boulettes, les saisir, cuire dans la sauce tomate puis servir avec du pain ou de la semoule.",
+    "prep_time": 45,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Assida (semoule douce)",
+    "author_name": "Nadia Kheriji",
+    "image_url": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Semoule fine, eau, beurre, miel, cannelle",
+    "steps": "Cuire la semoule dans l eau bouillante jusqu a obtenir une pate onctueuse, ajouter beurre et servir avec miel et cannelle.",
+    "prep_time": 20,
+    "difficulty": "Facile",
+    "category": "Dessert"
+  },
+  {
+    "title": "Mesfouf sucré",
+    "author_name": "Leila Sellami",
+    "image_url": "https://images.unsplash.com/photo-1496412705862-e0088f16f791?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Semoule, raisins secs, amandes, sucre, beurre, eau de fleur d oranger",
+    "steps": "Vapeuriser la semoule puis melanger avec fruits secs, sucre, beurre et un filet d eau de fleur d oranger.",
+    "prep_time": 50,
+    "difficulty": "Facile",
+    "category": "Dessert"
+  }
+  ,
+  {
+    "title": "Boureks au thon",
+    "author_name": "Rachida M",
+    "image_url": "https://images.unsplash.com/photo-1604908176902-0f4fd6a8b8f4?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Feuilles de brick, thon, pomme de terre, oignon, epices, huile",
+    "steps": "Garnir les feuilles, plier en triangles puis frire jusqu a dorure.",
+    "prep_time": 30,
+    "difficulty": "Facile",
+    "category": "Entree"
+  },
+  {
+    "title": "Riz au lait à la tunisienne",
+    "author_name": "Sabrina Mansour",
+    "image_url": "https://images.unsplash.com/photo-1546069901-eacef0df6022?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Riz, lait, sucre, cannelle, vanille, zeste de citron",
+    "steps": "Cuire le riz dans le lait sucre et aromates jusqu a consistance onctueuse.",
+    "prep_time": 40,
+    "difficulty": "Facile",
+    "category": "Dessert"
+  },
+  {
+    "title": "Griwech",
+    "author_name": "Olfa Ben Khelifa",
+    "image_url": "https://images.unsplash.com/photo-1528731708534-816fe59f90a6?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Farine, oeufs, beurre, huile, miel, graines de sesame",
+    "steps": "Former des tresses, frire puis tremper dans le miel chaud.",
+    "prep_time": 90,
+    "difficulty": "Difficile",
+    "category": "Dessert"
+  },
+  {
+    "title": "Msemmen",
+    "author_name": "Habib Triki",
+    "image_url": "https://images.unsplash.com/photo-1512058564366-c9e3f0a7ad72?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Farine, semoule fine, eau, sel, huile, beurre",
+    "steps": "Petrir, etirer en couche fine, plier puis cuire a la poele et servir chaud.",
+    "prep_time": 45,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Bissara",
+    "author_name": "Sana Jarraya",
+    "image_url": "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Fèves seches ou pois cassés, ail, cumin, huile d olive, eau",
+    "steps": "Cuire les legumes secs, mixer en soupe epaissie, assaisonner et servir avec huile d olive.",
+    "prep_time": 80,
+    "difficulty": "Facile",
+    "category": "Entree"
+  }
+  ,
+  {
+    "title": "Chakchouka",
+    "author_name": "Salma Mzoughi",
+    "image_url": "https://images.unsplash.com/photo-1600698247684-5b676d3c2fa3?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Tomates, poivrons, oignons, ail, oeufs, huile, harissa, cumin",
+    "steps": "Faire revenir les oignons et poivrons, ajouter tomates et epices, mijoter puis casser les oeufs et cuire a point.",
+    "prep_time": 30,
+    "difficulty": "Facile",
+    "category": "Plat"
+  },
+  {
+    "title": "Kebda m'chermla",
+    "author_name": "Lotfi Ben Amor",
+    "image_url": "https://images.unsplash.com/photo-1546069901-eacef0df6022?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Foie de boeuf ou de veau, ail, persil, harissa, huile, citron",
+    "steps": "Saisir le foie tranche, ajouter ail, persil et harissa, deguster avec du pain frais.",
+    "prep_time": 25,
+    "difficulty": "Facile",
+    "category": "Plat"
+  },
+  {
+    "title": "Couscous au poulet",
+    "author_name": "Rim Jaziri",
+    "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Semoule, poulet, navets, carottes, courgettes, pois chiches, epices",
+    "steps": "Cuire le poulet et les legumes dans un bouillon epice, servir sur la semoule vapeur.",
+    "prep_time": 90,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Tagine malsouka",
+    "author_name": "Imen Khemiri",
+    "image_url": "https://images.unsplash.com/photo-1512058564366-c9e3f0a7ad72?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Feuilles de malsouka, pommes de terre, viande hachee, oeufs, fromage, epices",
+    "steps": "Alterner couches de malsouka et garniture jusqu a cuisson, couper en parts et servir chaud.",
+    "prep_time": 70,
+    "difficulty": "Moyen",
+    "category": "Plat"
+  },
+  {
+    "title": "Poisson à la chermoula",
+    "author_name": "Nader Rekik",
+    "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+    "ingredients": "Poisson entier ou filets, coriandre, persil, cumin, paprika, ail, citron, huile",
+    "steps": "Mariner le poisson dans la chermoula, griller ou cuire au four jusqu a tendreté.",
+    "prep_time": 35,
+    "difficulty": "Facile",
+    "category": "Plat"
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "project": "EL Koujina",
+  "generated_at": "2026-04-26",
+  "summary": {
+    "frontend_mode": "active (localStorage)",
+    "backend_mode": "available in repository (Express + SQLite)",
+    "note": "Current client pages use localStorage directly and are not yet connected to backend API endpoints."
+  },
+  "features": {
+    "frontend": {
+      "authentication": [
+        "User registration with unique email validation",
+        "User login with local session persistence",
+        "Logout from dynamic navbar",
+        "Login/Register feedback messages"
+      ],
+      "navigation_and_access": [
+        "Shared navbar rendered on all pages",
+        "Active page link highlighting",
+        "Protected routes with auth guard for profile and add recipe pages",
+        "Automatic redirection to login when not authenticated"
+      ],
+      "recipe_management": [
+        "Create recipe",
+        "Edit own recipe",
+        "Delete own recipe",
+        "Form validation for required fields",
+        "Category and difficulty selection",
+        "Preparation time handling"
+      ],
+      "recipe_media": [
+        "Image URL support",
+        "Local image upload support (JPG/PNG/WebP)",
+        "Client-side file size limit (2 MB)",
+        "Image preview before save",
+        "Data URL storage for uploaded images"
+      ],
+      "feed_and_catalog": [
+        "Home page hero section",
+        "Recent community recipes feed",
+        "Default static recipes section",
+        "All recipes listing page",
+        "Filter by category",
+        "Filter by difficulty",
+        "Recipe cards with metadata (category, difficulty, prep time)"
+      ],
+      "social_interactions": [
+        "Like/unlike toggle per recipe",
+        "Comments per recipe",
+        "Star rating from 1 to 5",
+        "Average rating and vote count display",
+        "Per-recipe comment count",
+        "Per-recipe like count",
+        "Per-user current rating state"
+      ],
+      "profile": [
+        "Display current user profile information",
+        "Update profile (name, bio, photo URL)",
+        "List current user recipes",
+        "Quick edit links from profile recipes list"
+      ],
+      "competition": [
+        "Single official competition model",
+        "Monthly participation logic",
+        "Submit one own recipe for the month",
+        "Vote once per month per user",
+        "Participants cannot vote in the same month",
+        "Monthly ranking display",
+        "Monthly winner display",
+        "Winners history display"
+      ],
+      "ui_ux": [
+        "Responsive layout for mobile/tablet/desktop",
+        "Unified message component for success/error states",
+        "Fallback content for empty states"
+      ]
+    },
+    "data_layer_frontend": {
+      "storage": [
+        "Browser localStorage persistence",
+        "Automatic initialization of data schema",
+        "Auto-migration/repair of missing fields",
+        "Centralized next ID generation"
+      ],
+      "entities": [
+        "users",
+        "recipes",
+        "comments",
+        "likes",
+        "ratings",
+        "competitions",
+        "entries",
+        "votes"
+      ],
+      "seed_data": [
+        "Seeded demo users",
+        "Seeded community recipes",
+        "Seeded default recipes",
+        "Seeded single competition"
+      ],
+      "derived_data": [
+        "author_name enrichment",
+        "like_count aggregation",
+        "comment_count aggregation",
+        "rating_count aggregation",
+        "rating_average computation",
+        "current_user_rating resolution",
+        "competition ranking and winner computation"
+      ]
+    },
+    "backend_api": {
+      "server_core": [
+        "Express server with JSON parsing",
+        "CORS enabled",
+        "Static serving of client folder",
+        "Static serving of uploads folder",
+        "Health endpoint",
+        "Frontend fallback routing"
+      ],
+      "security": [
+        "JWT-based authentication",
+        "Authorization middleware for protected routes",
+        "Password hashing with bcrypt"
+      ],
+      "database": [
+        "SQLite database initialization",
+        "Automatic table creation",
+        "Foreign key constraints enabled",
+        "Cascade delete relations",
+        "Default competition seed in database"
+      ],
+      "api_modules": {
+        "auth": [
+          "POST /api/auth/register",
+          "POST /api/auth/login"
+        ],
+        "users": [
+          "GET /api/users/me",
+          "PUT /api/users/me",
+          "GET /api/users/:id/recipes"
+        ],
+        "recipes": [
+          "GET /api/recipes",
+          "GET /api/recipes/:id",
+          "POST /api/recipes",
+          "PUT /api/recipes/:id",
+          "DELETE /api/recipes/:id"
+        ],
+        "comments": [
+          "POST /api/recipes/:id/comments",
+          "DELETE /api/comments/:id"
+        ],
+        "likes": [
+          "POST /api/recipes/:id/like"
+        ],
+        "competitions": [
+          "GET /api/competitions",
+          "POST /api/competitions",
+          "POST /api/competitions/:id/submit",
+          "POST /api/competitions/:id/vote",
+          "GET /api/competitions/:id/ranking"
+        ],
+        "health": [
+          "GET /api/health"
+        ]
+      }
+    }
+  }
+}

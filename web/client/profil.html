@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EL Koujina - Profil</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-root"></div>
+
+    <main class="page">
+      <h1 class="section-title">Profil utilisateur</h1>
+      <div id="profile-info"></div>
+
+      <article class="card" style="margin-top: 12px;">
+        <h2>Modifier mon profil</h2>
+        <form id="profile-form">
+          <label>Nom
+            <input id="name" required />
+          </label>
+
+          <label>Bio courte
+            <textarea id="bio" placeholder="Parle un peu de toi..."></textarea>
+          </label>
+
+          <label>Photo (URL)
+            <input id="photo_url" placeholder="https://..." />
+          </label>
+
+          <button class="btn btn-primary" type="submit">Mettre a jour</button>
+        </form>
+        <p id="profile-message" class="message"></p>
+      </article>
+
+      <h2 class="section-title">Mes recettes</h2>
+      <div id="my-recipes" class="grid"></div>
+    </main>
+
+    <script src="./js/storage.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/profile.js"></script>
+  </body>
+</html>

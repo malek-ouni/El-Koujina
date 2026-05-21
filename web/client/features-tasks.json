@@ -1,0 +1,529 @@
+{
+  "project": "EL Koujina",
+  "scope": "web/client",
+  "generated_at": "2026-04-26",
+  "features": [
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1001",
+      "title": "authentification utilisateur (inscription, connexion, session)",
+      "description": "Developper le module d authentification front-end avec inscription, connexion, gestion de session locale et redirection des utilisateurs vers les pages appropriees.",
+      "user_story": "En tant qu utilisateur, je veux creer un compte et me connecter rapidement afin d acceder aux fonctionnalites communautaires de la plateforme.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-AUT-00",
+            "title": "Diagramme de sequence du flux d authentification",
+            "description": "Concevoir un diagramme UML de sequence couvrant inscription, connexion, echec de connexion et deconnexion.",
+            "guidelines": "Le diagramme doit inclure auth.js, storage.js, localStorage et les pages login/register avec les transitions de navigation.",
+            "priority": 9,
+            "start_date": "2026-05-01",
+            "due_date": "2026-05-02",
+            "sprint_number": 1
+          },
+          {
+            "id": "DES-AUT-01",
+            "title": "Diagramme de classes des objets user/session",
+            "description": "Modeliser les attributs utilisateurs, les regles d unicite email et la relation avec la session courante.",
+            "guidelines": "Inclure les champs id, name, email, password, bio, photo_url et created_at avec les validations appliquees.",
+            "priority": 8,
+            "start_date": "2026-05-01",
+            "due_date": "2026-05-03",
+            "sprint_number": 1
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-AUT-01",
+            "title": "Implementer inscription avec verification email unique",
+            "description": "Developper la soumission du formulaire register avec normalisation email et retour utilisateur en cas de doublon.",
+            "guidelines": "Afficher des messages clairs dans auth-message et conserver une UX fluide sans rechargement brutal.",
+            "priority": 9,
+            "start_date": "2026-05-02",
+            "due_date": "2026-05-04",
+            "sprint_number": 1
+          },
+          {
+            "id": "FE-AUT-02",
+            "title": "Implementer connexion et redirection vers accueil",
+            "description": "Valider les identifiants, stocker l utilisateur courant puis rediriger vers index.html.",
+            "guidelines": "En cas d erreur, afficher le message sans quitter la page et garder les comportements coherents sur mobile/desktop.",
+            "priority": 9,
+            "start_date": "2026-05-03",
+            "due_date": "2026-05-05",
+            "sprint_number": 1
+          },
+          {
+            "id": "FE-AUT-03",
+            "title": "Implementer deconnexion depuis la navbar",
+            "description": "Ajouter la suppression de session et la redirection vers login lors du clic sur deconnexion.",
+            "guidelines": "Mettre a jour la navbar immediatement apres logout pour repasser en mode visiteur.",
+            "priority": 8,
+            "start_date": "2026-05-04",
+            "due_date": "2026-05-05",
+            "sprint_number": 1
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-AUT-01",
+            "title": "Tester les scenarios de connexion invalide",
+            "description": "Verifier les erreurs email inconnu, mot de passe incorrect et champs vides.",
+            "guidelines": "Documenter les resultats attendus et les messages exacts renvoyes a l utilisateur.",
+            "priority": 8,
+            "start_date": "2026-05-05",
+            "due_date": "2026-05-06",
+            "sprint_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1002",
+      "title": "navigation globale et protection des pages",
+      "description": "Developper une navigation dynamique selon l etat de connexion avec protection d acces aux pages privees.",
+      "user_story": "En tant qu utilisateur, je veux naviguer facilement et etre redirige vers la connexion quand une action necessite un compte actif.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-NAV-00",
+            "title": "Diagramme de navigation multi-pages",
+            "description": "Concevoir la cartographie des routes HTML et des liens entre pages publiques et privees.",
+            "guidelines": "Inclure index, recettes, ajouter-recette, competitions, profil, login et register avec les regles d acces.",
+            "priority": 8,
+            "start_date": "2026-05-01",
+            "due_date": "2026-05-02",
+            "sprint_number": 1
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-NAV-01",
+            "title": "Construire navbar dynamique selon session",
+            "description": "Afficher Connexion/Inscription pour visiteurs et Deconnexion pour utilisateurs connectes.",
+            "guidelines": "Conserver un seul composant de navbar reutilisable par toutes les pages.",
+            "priority": 9,
+            "start_date": "2026-05-02",
+            "due_date": "2026-05-03",
+            "sprint_number": 1
+          },
+          {
+            "id": "FE-NAV-02",
+            "title": "Mettre en place requireAuth sur pages sensibles",
+            "description": "Proteger profil et ajouter-recette avec redirection automatique vers login en absence de session.",
+            "guidelines": "Gerer les retours visuels et eviter les ecrans vides lors de la redirection.",
+            "priority": 9,
+            "start_date": "2026-05-03",
+            "due_date": "2026-05-04",
+            "sprint_number": 1
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-NAV-01",
+            "title": "Valider l etat actif des liens",
+            "description": "Verifier que le lien de la page courante est correctement surligne dans la navbar.",
+            "guidelines": "Tester sur toutes les pages et pour les deux etats visiteur/connecte.",
+            "priority": 7,
+            "start_date": "2026-05-04",
+            "due_date": "2026-05-05",
+            "sprint_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1003",
+      "title": "gestion des recettes (creation, edition, suppression)",
+      "description": "Developper un module CRUD complet des recettes avec formulaire unique add/edit et controle d autorisation par proprietaire.",
+      "user_story": "En tant qu auteur de recettes, je veux publier et modifier mes recettes afin de partager mon contenu culinaire avec la communaute.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-REC-00",
+            "title": "Diagramme de sequence add/edit recette",
+            "description": "Concevoir le flux de creation, edition via query param edit et redirection apres sauvegarde.",
+            "guidelines": "Inclure recipe-form.js, storage.js, page ajouter-recette.html et la navigation vers recettes.html.",
+            "priority": 9,
+            "start_date": "2026-05-06",
+            "due_date": "2026-05-07",
+            "sprint_number": 2
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-REC-01",
+            "title": "Implementer creation recette avec validations",
+            "description": "Traiter les champs obligatoires, convertir prep_time en nombre et enregistrer l auteur courant.",
+            "guidelines": "Bloquer la soumission si le formulaire est invalide et afficher un message utilisateur explicite.",
+            "priority": 9,
+            "start_date": "2026-05-07",
+            "due_date": "2026-05-09",
+            "sprint_number": 2
+          },
+          {
+            "id": "FE-REC-02",
+            "title": "Implementer edition recette par proprietaire",
+            "description": "Precharger les donnees de recette en mode edit et sauvegarder les modifications si autorise.",
+            "guidelines": "Interdire toute modification d une recette qui n appartient pas a l utilisateur connecte.",
+            "priority": 9,
+            "start_date": "2026-05-08",
+            "due_date": "2026-05-10",
+            "sprint_number": 2
+          },
+          {
+            "id": "FE-REC-03",
+            "title": "Implementer suppression recette avec nettoyage",
+            "description": "Supprimer recette et entites liees (likes, commentaires, ratings, entries, votes).",
+            "guidelines": "Ajouter une confirmation utilisateur avant suppression definitive.",
+            "priority": 8,
+            "start_date": "2026-05-09",
+            "due_date": "2026-05-10",
+            "sprint_number": 2
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-REC-01",
+            "title": "Tester permissions CRUD recettes",
+            "description": "Verifier que seuls les proprietaires peuvent modifier ou supprimer leurs recettes.",
+            "guidelines": "Couvrir les cas autorises et non autorises avec comptes differents.",
+            "priority": 8,
+            "start_date": "2026-05-10",
+            "due_date": "2026-05-11",
+            "sprint_number": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1004",
+      "title": "media recette (url image, upload local, apercu)",
+      "description": "Developper la gestion d image dans le formulaire recette avec URL externe, upload fichier local et preview immediate.",
+      "user_story": "En tant qu utilisateur, je veux joindre une image a ma recette pour mieux presenter le plat aux autres membres.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-MED-00",
+            "title": "Diagramme de flux import image",
+            "description": "Concevoir le flux de lecture fichier, conversion Data URL, controle de taille et affichage de preview.",
+            "guidelines": "Inclure les cas d erreur de lecture et de depassement de la limite 2 MB.",
+            "priority": 8,
+            "start_date": "2026-05-06",
+            "due_date": "2026-05-07",
+            "sprint_number": 2
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-MED-01",
+            "title": "Implementer upload image local en data URL",
+            "description": "Convertir les fichiers image via FileReader et stocker la donnee dans image_url.",
+            "guidelines": "Accepter JPG/PNG/WebP, et afficher une erreur claire si la lecture echoue.",
+            "priority": 8,
+            "start_date": "2026-05-07",
+            "due_date": "2026-05-08",
+            "sprint_number": 2
+          },
+          {
+            "id": "FE-MED-02",
+            "title": "Appliquer la limite de taille 2 MB",
+            "description": "Bloquer les fichiers trop lourds et reset proprement le champ file.",
+            "guidelines": "La validation doit etre immediate et ne pas casser les autres champs du formulaire.",
+            "priority": 8,
+            "start_date": "2026-05-07",
+            "due_date": "2026-05-08",
+            "sprint_number": 2
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-MED-01",
+            "title": "Tester preview image url/upload",
+            "description": "Verifier la bascule automatique entre URL image et fichier local dans l apercu.",
+            "guidelines": "Tester avec image valide, URL invalide et suppression de selection fichier.",
+            "priority": 7,
+            "start_date": "2026-05-08",
+            "due_date": "2026-05-09",
+            "sprint_number": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1005",
+      "title": "fil de recettes, filtres et interactions sociales",
+      "description": "Developper l affichage des recettes communautaires avec filtres et interactions likes/commentaires/notes en temps reel.",
+      "user_story": "En tant que membre, je veux decouvrir des recettes, les filtrer et interagir avec elles pour enrichir la communaute.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-FED-00",
+            "title": "Diagramme de composant carte recette interactive",
+            "description": "Concevoir la structure UI d une carte recette avec meta, actions et bloc commentaires.",
+            "guidelines": "Inclure les composants boutons like/comment/rating et les donnees de comptage associees.",
+            "priority": 9,
+            "start_date": "2026-05-11",
+            "due_date": "2026-05-12",
+            "sprint_number": 3
+          },
+          {
+            "id": "DES-FED-01",
+            "title": "Diagramme de sequence interaction sociale",
+            "description": "Modeliser les appels addComment, toggleRecipeLike, setRecipeRating et rafraichissement du feed.",
+            "guidelines": "Montrer les points de controle d authentification avant chaque action.",
+            "priority": 9,
+            "start_date": "2026-05-11",
+            "due_date": "2026-05-12",
+            "sprint_number": 3
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-FED-01",
+            "title": "Implementer filtrage categorie et difficulte",
+            "description": "Relier les selecteurs du catalogue a listCommunityRecipes et rafraichir la grille instantanement.",
+            "guidelines": "Conserver l etat vide utilisateur si aucun resultat ne correspond aux filtres actifs.",
+            "priority": 8,
+            "start_date": "2026-05-12",
+            "due_date": "2026-05-13",
+            "sprint_number": 3
+          },
+          {
+            "id": "FE-FED-02",
+            "title": "Implementer likes et commentaires par recette",
+            "description": "Ajouter l ouverture du commentaire, la soumission et le compteur dynamique des interactions.",
+            "guidelines": "Rediriger vers login si utilisateur non connecte, sans perte de stabilite UI.",
+            "priority": 9,
+            "start_date": "2026-05-12",
+            "due_date": "2026-05-14",
+            "sprint_number": 3
+          },
+          {
+            "id": "FE-FED-03",
+            "title": "Implementer notation etoiles 1 a 5",
+            "description": "Permettre la notation par utilisateur et afficher moyenne + nombre de votes sur chaque carte.",
+            "guidelines": "Empocher les valeurs hors plage et conserver la derniere note utilisateur en etat actif.",
+            "priority": 8,
+            "start_date": "2026-05-13",
+            "due_date": "2026-05-14",
+            "sprint_number": 3
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-FED-01",
+            "title": "Tester calcul des compteurs sociaux",
+            "description": "Verifier like_count, comment_count, rating_average et rating_count apres actions successives.",
+            "guidelines": "Utiliser plusieurs comptes pour valider la coherence des agregats.",
+            "priority": 8,
+            "start_date": "2026-05-14",
+            "due_date": "2026-05-15",
+            "sprint_number": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1006",
+      "title": "profil utilisateur et recettes personnelles",
+      "description": "Developper la page profil pour afficher les informations compte, mettre a jour le profil et consulter les recettes personnelles.",
+      "user_story": "En tant qu utilisateur connecte, je veux modifier mon profil et retrouver rapidement toutes mes recettes.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-PRF-00",
+            "title": "Diagramme de classe profil utilisateur",
+            "description": "Concevoir les champs modifiables du profil et les dependances avec les recettes publiees.",
+            "guidelines": "Inclure les contraintes de champ vide, trimming et persistance locale.",
+            "priority": 7,
+            "start_date": "2026-05-15",
+            "due_date": "2026-05-16",
+            "sprint_number": 3
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-PRF-01",
+            "title": "Afficher bloc profil et formulaire pre-rempli",
+            "description": "Charger les donnees utilisateur courant et remplir automatiquement les champs du formulaire profil.",
+            "guidelines": "Afficher des valeurs de fallback propres si bio/photo_url ne sont pas renseignees.",
+            "priority": 8,
+            "start_date": "2026-05-16",
+            "due_date": "2026-05-17",
+            "sprint_number": 3
+          },
+          {
+            "id": "FE-PRF-02",
+            "title": "Implementer mise a jour profil persistante",
+            "description": "Sauvegarder name, bio et photo_url puis rafraichir l affichage du profil et la navbar.",
+            "guidelines": "Afficher un message de succes ou d erreur clair dans profile-message.",
+            "priority": 8,
+            "start_date": "2026-05-16",
+            "due_date": "2026-05-18",
+            "sprint_number": 3
+          },
+          {
+            "id": "FE-PRF-03",
+            "title": "Lister mes recettes avec lien edition",
+            "description": "Afficher les recettes de l utilisateur connecte triees par date avec acces direct au mode edit.",
+            "guidelines": "Afficher un etat vide explicite quand l utilisateur n a aucune recette.",
+            "priority": 7,
+            "start_date": "2026-05-17",
+            "due_date": "2026-05-18",
+            "sprint_number": 3
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-PRF-01",
+            "title": "Tester persistance profil apres navigation",
+            "description": "Verifier la conservation des modifications profil sur rechargement et changement de page.",
+            "guidelines": "Executer le test sur plusieurs utilisateurs pour eviter toute fuite de session.",
+            "priority": 7,
+            "start_date": "2026-05-18",
+            "due_date": "2026-05-19",
+            "sprint_number": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1007",
+      "title": "competition mensuelle officielle",
+      "description": "Developper le module competition unique avec participation mensuelle, vote encadre, classement et historique des gagnants.",
+      "user_story": "En tant que participant, je veux soumettre une recette au defi du mois et voter de maniere equitable pour choisir le gagnant.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-CMP-00",
+            "title": "Diagramme de classes competition/entries/votes",
+            "description": "Concevoir la structure des entites competition, entry, vote et leurs contraintes de mois.",
+            "guidelines": "Montrer les champs month_key, competition_id, recipe_id, user_id et les regles d unicite metier.",
+            "priority": 9,
+            "start_date": "2026-05-19",
+            "due_date": "2026-05-20",
+            "sprint_number": 4
+          },
+          {
+            "id": "DES-CMP-01",
+            "title": "Diagramme de sequence soumission et vote",
+            "description": "Modeliser les etapes de soumission recette, vote, recalcul classement et affichage gagnant mensuel.",
+            "guidelines": "Integrer les controles de statut competition, interdiction participant-votant et une seule action par mois.",
+            "priority": 9,
+            "start_date": "2026-05-19",
+            "due_date": "2026-05-20",
+            "sprint_number": 4
+          }
+        ],
+        "frontend": [
+          {
+            "id": "FE-CMP-01",
+            "title": "Implementer soumission recette du mois",
+            "description": "Permettre au participant de soumettre une seule recette personnelle pour le mois courant.",
+            "guidelines": "Bloquer la soumission en cas de doublon et afficher un message utilisateur precis.",
+            "priority": 9,
+            "start_date": "2026-05-20",
+            "due_date": "2026-05-21",
+            "sprint_number": 4
+          },
+          {
+            "id": "FE-CMP-02",
+            "title": "Implementer vote mensuel avec contraintes",
+            "description": "Autoriser un seul vote par utilisateur et interdire le vote des participants du mois courant.",
+            "guidelines": "Afficher les boutons de vote uniquement quand les conditions metier sont remplies.",
+            "priority": 9,
+            "start_date": "2026-05-20",
+            "due_date": "2026-05-22",
+            "sprint_number": 4
+          },
+          {
+            "id": "FE-CMP-03",
+            "title": "Afficher classement, gagnant et historique",
+            "description": "Presenter le ranking mensuel, le gagnant du mois et l historique des gagnants precedents.",
+            "guidelines": "Appliquer le tri par votes puis date de soumission en cas d egalite.",
+            "priority": 8,
+            "start_date": "2026-05-21",
+            "due_date": "2026-05-22",
+            "sprint_number": 4
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-CMP-01",
+            "title": "Tester scenarios limites de competition",
+            "description": "Verifier soumission invalide, double vote, vote participant et recette non inscrite.",
+            "guidelines": "Produire une checklist de non-regression des regles metier competition.",
+            "priority": 8,
+            "start_date": "2026-05-22",
+            "due_date": "2026-05-23",
+            "sprint_number": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b27f26a-b76d-4f28-9d0f-95db1ddc1008",
+      "title": "couche de donnees locale et qualite globale",
+      "description": "Consolider la couche storage et la qualite transversale du projet: seeds, migration de donnees, responsive et documentation technique.",
+      "user_story": "En tant qu equipe produit, nous voulons un socle local fiable et documente afin de maintenir le projet facilement et eviter les regressions.",
+      "tasks": {
+        "design_uml": [
+          {
+            "id": "DES-DAT-00",
+            "title": "Diagramme d architecture de stockage local",
+            "description": "Concevoir l architecture logique de storage.js avec initialisation, versionnement et fonctions de service.",
+            "guidelines": "Distinguer les operations CRUD, enrichissement de recettes et calculs d agregats competitifs.",
+            "priority": 8,
+            "start_date": "2026-05-23",
+            "due_date": "2026-05-24",
+            "sprint_number": 4
+          }
+        ],
+        "data_layer": [
+          {
+            "id": "DL-DAT-01",
+            "title": "Renforcer initStorage et migrations",
+            "description": "Verifier la creation/reparation des champs nextIds, ratings, entries, votes et month_key.",
+            "guidelines": "Les migrations doivent etre idempotentes et sans perte de donnees existantes.",
+            "priority": 9,
+            "start_date": "2026-05-24",
+            "due_date": "2026-05-25",
+            "sprint_number": 4
+          },
+          {
+            "id": "DL-DAT-02",
+            "title": "Garantir l enrichissement des recettes",
+            "description": "Uniformiser author_name, like_count, comment_count, rating_count, rating_average et current_user_rating.",
+            "guidelines": "Les fonctions de listing doivent toujours retourner un objet recette directement exploitable par le front.",
+            "priority": 8,
+            "start_date": "2026-05-24",
+            "due_date": "2026-05-25",
+            "sprint_number": 4
+          }
+        ],
+        "qa": [
+          {
+            "id": "QA-DAT-01",
+            "title": "Checklist complete de non-regression projet",
+            "description": "Executer un parcours bout en bout couvrant auth, recettes, interactions, profil et competition.",
+            "guidelines": "Documenter les tests manuels sur desktop/mobile et sur plusieurs navigateurs.",
+            "priority": 8,
+            "start_date": "2026-05-25",
+            "due_date": "2026-05-26",
+            "sprint_number": 4
+          },
+          {
+            "id": "QA-DAT-02",
+            "title": "Rediger documentation technique de maintenance",
+            "description": "Produire un document de reference des modules JS, structures de donnees et conventions de code.",
+            "guidelines": "Le document doit permettre a un nouveau developpeur de contribuer sans ambiguite.",
+            "priority": 7,
+            "start_date": "2026-05-25",
+            "due_date": "2026-05-27",
+            "sprint_number": 4
+          }
+        ]
+      }
+    }
+  ]
+}

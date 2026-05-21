@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EL Koujina - Inscription</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-root"></div>
+
+    <main class="page">
+      <h1 class="section-title">Inscription</h1>
+      <article class="card" style="max-width: 520px;">
+        <form id="register-form">
+          <label>Nom
+            <input id="name" required />
+          </label>
+
+          <label>Email
+            <input id="email" type="email" required />
+          </label>
+
+          <label>Mot de passe
+            <input id="password" type="password" minlength="6" required />
+          </label>
+
+          <button class="btn btn-primary" type="submit">Creer mon compte</button>
+        </form>
+        <p id="auth-message" class="message"></p>
+      </article>
+    </main>
+
+    <script src="./js/storage.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/auth.js"></script>
+  </body>
+</html>

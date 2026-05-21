@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#fff4e6"/>
+  <g transform="translate(120,90)">
+    <ellipse cx="260" cy="250" rx="240" ry="120" fill="#7f2b1b" opacity="0.95"/>
+    <ellipse cx="260" cy="210" rx="200" ry="70" fill="#b85a36" opacity="0.9"/>
+    <text x="260" y="520" font-family="Arial, sans-serif" font-size="28" fill="#63321f" text-anchor="middle">Kamounia</text>
+  </g>
+</svg>
